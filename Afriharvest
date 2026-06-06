@@ -1,0 +1,64 @@
+name: afriharvest
+description: AI-Powered Farming Assistant for Zambia & South Africa
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # UI & Design
+  cupertino_icons: ^1.0.6
+  google_fonts: ^6.1.0
+  flutter_svg: ^2.0.7
+  lottie: ^2.7.0
+  
+  # State Management
+  provider: ^6.0.5
+  
+  # Database & Offline Storage
+  sqflite: ^2.3.0
+  shared_preferences: ^2.2.2
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  path_provider: ^2.1.0
+  
+  # Networking
+  dio: ^5.3.2
+  connectivity_plus: ^5.0.1
+  
+  # Location & Maps
+  geolocator: ^10.1.0
+  geocoding: ^2.1.1
+  
+  # Media & Voice
+  image_picker: ^1.0.4
+  camera: ^0.10.5
+  speech_to_text: ^6.5.1
+  flutter_tts: ^3.8.5
+  
+  # Authentication
+  local_auth: ^2.1.6
+  
+  # Notifications
+  flutter_local_notifications: ^15.1.0
+  
+  # Utilities
+  intl: ^0.18.1
+  url_launcher: ^6.2.1
+  share_plus: ^7.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/translations/
+    - assets/images/
+    - assets/animations/
